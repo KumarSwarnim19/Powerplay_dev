@@ -44,7 +44,7 @@ sudo su - devops_intern
 # Change Hostname,to check whether it is changed or not type hostname after exec.
 sudo hostnamectl set-hostname kumar-devops
 
-
+```
 
 
 ---
@@ -88,6 +88,7 @@ sudo bash -c "cat > /var/www/html/index.html" <<EOF
 </html>
 EOF
 
+```
 
 
 ---
@@ -150,11 +151,11 @@ sudo chmod +x /usr/local/bin/system_report.sh # +x is a special flag adds the eX
 sudo crontab -e
 
 # --- INSIDE THE FILE: Scroll to the bottom and add this exact line:
-*/5 * * * * /usr/local/bin/system_report.sh
+#*/5 * * * * /usr/local/bin/system_report.sh
 
 # (Save and Exit: Ctrl+X, then Y, then Enter)
 
-
+```
 ---
 
 ## Part 4: AWS Integration
@@ -167,13 +168,13 @@ sudo crontab -e
 * **Log Push:** Uploaded the formatted JSON payload securely using `aws logs put-log-events`.
 
 ### 2. Commands to Reproduce
-``bash
+```bash
 # 1. Install AWS CLI (Official v2 Installation)
 # Note: The standard 'apt' package is often outdated, so I used the official installer.
 
 sudo apt install unzip -y
 
-curl "[https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip](https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip)" -o "awscliv2.zip"
+curl "https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip" -o "awscliv2.zip"
 
 unzip awscliv2.zip
 
@@ -197,3 +198,5 @@ python3 -c 'import json, time; content=open("/var/log/system_report.log").read()
 
 # 5. Push to CloudWatch
 aws logs put-log-events --log-group-name /devops/intern-metrics --log-stream-name system_report_stream --log-events file://payload.json
+
+```
