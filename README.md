@@ -1,7 +1,7 @@
-# DevOps Intern Assignment - Powerplay
+# Powerplay
 
 ## Project Overview
-This repository contains the configuration steps, automation scripts. The project demonstrates Linux system administration, Bash scripting, automation with Cron, and AWS CloudWatch integration.
+This repository documents the end-to-end setup, automation, and monitoring of a Linux-based infrastructure on AWS. It serves as a comprehensive demonstration of core DevOps competencies, including system administration, Bash scripting, task scheduling with Cron, and cloud-native observability integration via AWS CloudWatch.
 
 ## Prerequisites
 * **AWS Account:** Free Tier eligible.
