@@ -1,0 +1,7 @@
+# */5 : Run every 5 minutes
+# * : Every hour
+# * : Every day of the month
+# * : Every month
+# * : Every day of the week
+
+*/5 * * * * /usr/local/bin/system_report.sh
